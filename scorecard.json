@@ -351,70 +351,21 @@
    "used_suggestion": 0,
    "best": "",
    "followers": null
+  },
+  {
+   "date": "2026-11-28",
+   "replies": 0,
+   "impressions": 0,
+   "likes": 0,
+   "replies_got": 0,
+   "avg_delay_h": null,
+   "used_suggestion": 0,
+   "best": "",
+   "followers": 50
   }
  ],
- "updated": "Nov 27 2026 12:32 PM CT",
+ "updated": "Nov 28 2026 07:29 AM CT",
  "rows": [
-  {
-   "id": "2123971954621181954",
-   "url": "https://x.com/onhand_terry/status/2123971954621181954",
-   "text": "My contact at Beehiiv 😄",
-   "kind": "replied_to",
-   "at": "Nov 20 08:49 PM CT",
-   "date": "2026-11-20",
-   "imp": 162,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "bm": 0,
-   "words": 5,
-   "parent_author": "?",
-   "parent_url": "https://x.com/i/status/2123788839990735100",
-   "parent_text": "a brief history of what happens when you get acquired by bending spoons:\n\n&gt; evernote: 129 people cut six weeks after the deal closed. the $130 plan is now $250\n\n&gt; brightcove: 2/3 of the US team ",
-   "parent_imp": 115085,
-   "delay_h": 12.1,
-   "score": 162
-  },
-  {
-   "id": "2123870668567540183",
-   "url": "https://x.com/onhand_terry/status/2123870668567540183",
-   "text": "Their problem is the existing customers giving feedback either hate it already and are looking to leave, or are staying and don’t want it to change. The latter cohort is getting too small to sustain the company. Don’t see a way out for them.",
-   "kind": "replied_to",
-   "at": "Nov 20 02:06 PM CT",
-   "date": "2026-11-20",
-   "imp": 147,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "bm": 0,
-   "words": 44,
-   "parent_author": "?",
-   "parent_url": "https://x.com/i/status/2123609219731796186",
-   "parent_text": "Honestly mad respect for owning it https://t.co/LnTAGxLaj3",
-   "parent_imp": 123001,
-   "delay_h": 17.3,
-   "score": 147
-  },
-  {
-   "id": "2123951610183205262",
-   "url": "https://x.com/onhand_terry/status/2123951610183205262",
-   "text": "Someone SPAC spending boons",
-   "kind": "replied_to",
-   "at": "Nov 20 07:28 PM CT",
-   "date": "2026-11-20",
-   "imp": 66,
-   "likes": 1,
-   "replies": 0,
-   "reposts": 0,
-   "bm": 0,
-   "words": 4,
-   "parent_author": "?",
-   "parent_url": "https://x.com/i/status/2123859702979211307",
-   "parent_text": "So whatever SaaS that Bending Spoons buys, start working on a cheaper replacement?",
-   "parent_imp": 9897,
-   "delay_h": 6.1,
-   "score": 86
-  },
   {
    "id": "2124197690573742215",
    "url": "https://x.com/onhand_terry/status/2124197690573742215",
@@ -431,41 +382,22 @@
    "parent_author": "?",
    "parent_url": "https://x.com/i/status/2123927898704982299",
    "parent_text": "I am hiring the core team to build the foundation of Skill Factory in Austin, TX\n\nIf training 10 million Americans a year in Manufacturing and re-designing this part of life for generations excites yo",
-   "parent_imp": 137379,
+   "parent_imp": 137475,
    "delay_h": 17.9,
    "score": 51
-  },
-  {
-   "id": "2123959798412550176",
-   "url": "https://x.com/onhand_terry/status/2123959798412550176",
-   "text": "It’s not, continue!",
-   "kind": "replied_to",
-   "at": "Nov 20 08:00 PM CT",
-   "date": "2026-11-20",
-   "imp": 10,
-   "likes": 0,
-   "replies": 0,
-   "reposts": 0,
-   "bm": 0,
-   "words": 3,
-   "parent_author": "?",
-   "parent_url": "https://x.com/i/status/2123544262398951695",
-   "parent_text": "This came home from Kindergarten today.\n\nMy work is done here. 🦃 🇺🇸🚀💪 https://t.co/WVopeNowAw",
-   "parent_imp": 635392,
-   "delay_h": 27.5,
-   "score": 10
   }
  ],
  "notes": {
-  "date": "2026-11-27",
-  "summary": "Black Friday PM: still no new replies since Sat Nov 21. Last 7 days: 5 replies, all Nov 20-21; neither this morning's @LoganARobison pick nor any queue pick this week was used.",
+  "date": "2026-11-28",
+  "summary": "Saturday AM: no new replies since Sat Nov 21. Last 7 days: 1 reply (@codyaims, 31 views, 1 like); no queue picks used this week.",
   "lessons": [
-   "Big parents still carry reach: @denk_tweets (115k-view parent) is the top reply this week at 162 impressions.",
-   "Short off-queue replies keep landing likes: @AgustinLebron3 and @codyaims each got 1 like.",
-   "A 6-day gap means zero new reach; one early reply on a fresh pick would restart the data."
+   "Big parents still carry reach: the @codyaims parent had 137k views, but a short 'DM'ing you' reply only drew 31.",
+   "Off-queue replies to accounts Terry already knows keep landing likes; the queue picks are going unused.",
+   "A 7-day gap means zero new reach; one early reply on a fresh pick would restart the data."
   ],
   "trends": [
-   "Last 7 days: 5 replies, all Nov 20-21. Nothing posted Nov 22 to 27 so far."
-  ]
+   "Last 7 days: 1 reply (Nov 21). Nothing posted Nov 22 to 28 so far."
+  ],
+  "followers": 50
  }
 }
