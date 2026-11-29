@@ -362,41 +362,31 @@
    "used_suggestion": 0,
    "best": "",
    "followers": 50
-  }
- ],
- "updated": "Nov 28 2026 12:30 PM CT",
- "rows": [
+  },
   {
-   "id": "2124197690573742215",
-   "url": "https://x.com/onhand_terry/status/2124197690573742215",
-   "text": "DM’ing you",
-   "kind": "replied_to",
-   "at": "Nov 21 11:46 AM CT",
-   "date": "2026-11-21",
-   "imp": 31,
-   "likes": 1,
+   "date": "2026-11-29",
    "replies": 0,
-   "reposts": 0,
-   "bm": 0,
-   "words": 2,
-   "parent_author": "?",
-   "parent_url": "https://x.com/i/status/2123927898704982299",
-   "parent_text": "I am hiring the core team to build the foundation of Skill Factory in Austin, TX\n\nIf training 10 million Americans a year in Manufacturing and re-designing this part of life for generations excites yo",
-   "parent_imp": 137475,
-   "delay_h": 17.9,
-   "score": 51
+   "impressions": 0,
+   "likes": 0,
+   "replies_got": 0,
+   "avg_delay_h": null,
+   "used_suggestion": 0,
+   "best": "",
+   "followers": 50
   }
  ],
+ "updated": "Nov 29 2026 07:33 AM CT",
+ "rows": [],
  "notes": {
-  "date": "2026-11-28",
-  "summary": "Saturday PM: no replies from @onhand_terry in the last 7 days (fetched 12:30 PM CT). Nov 21's @codyaims reply has rolled out of the window.",
+  "date": "2026-11-29",
+  "summary": "Sunday AM: still no replies from @onhand_terry in the last 7 days (fetched 7:35 AM CT). The queue picks from Nov 27 and 28 went unused.",
   "lessons": [
    "Big parents still carry reach: the @codyaims parent had 137k views, but a short 'DM'ing you' reply only drew 31.",
-   "Off-queue replies to accounts Terry already knows keep landing likes; the queue picks are going unused.",
-   "A 7-day gap means zero new reach; one early reply on a fresh pick would restart the data."
+   "Off-queue replies to accounts Terry already knows have landed likes before; the queue picks are going unused.",
+   "Eight days without a reply means zero new reach; one early reply on a fresh pick would restart the data."
   ],
   "trends": [
-   "Last 7 days: 0 replies. Nothing posted Nov 22 to 28 so far."
+   "Last 7 days: 0 replies. Nothing posted Nov 22 to 29 so far."
   ],
   "followers": 50
  }
