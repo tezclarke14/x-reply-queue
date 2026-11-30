@@ -373,21 +373,92 @@
    "used_suggestion": 0,
    "best": "",
    "followers": 50
+  },
+  {
+   "date": "2026-11-30",
+   "replies": 0,
+   "impressions": 0,
+   "likes": 0,
+   "replies_got": 0,
+   "avg_delay_h": null,
+   "used_suggestion": 0,
+   "best": "",
+   "followers": null
   }
  ],
- "updated": "Nov 29 2026 12:30 PM CT",
- "rows": [],
+ "updated": "Nov 30 2026 07:29 AM CT",
+ "rows": [
+  {
+   "id": "2127229993969500654",
+   "url": "https://x.com/onhand_terry/status/2127229993969500654",
+   "text": "First half are all physical infrastructure",
+   "kind": "replied_to",
+   "at": "Nov 29 08:35 PM CT",
+   "date": "2026-11-29",
+   "imp": 1144,
+   "likes": 16,
+   "replies": 1,
+   "reposts": 0,
+   "bm": 0,
+   "words": 6,
+   "parent_author": "?",
+   "parent_url": "https://x.com/i/status/2127173954959974698",
+   "parent_text": "Time needed to be adopted by 25% of U.S. population:\n\nelectricity: 46 years  \ntelephone: 35 years  \nradio: 31 years  \ntv: 26 years  \npc: 16 years  \ncell phone: 13 years  \nworld wide web: 7 years  \nsma",
+   "parent_imp": 73707,
+   "delay_h": 3.7,
+   "score": 1494
+  },
+  {
+   "id": "2127228009199304910",
+   "url": "https://x.com/onhand_terry/status/2127228009199304910",
+   "text": "if you want the free money, you need a bit of that dog in ya",
+   "kind": "replied_to",
+   "at": "Nov 29 08:27 PM CT",
+   "date": "2026-11-29",
+   "imp": 68,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "bm": 0,
+   "words": 15,
+   "parent_author": "?",
+   "parent_url": "https://x.com/i/status/2127197796075987316",
+   "parent_text": "Perhaps the reason is that signing up for a Trump Account is a comedy of errors:\n\n1/ It requires you to download a mobile app\n2/ First time I entered in my email address, I got an error upon submissio",
+   "parent_imp": 224389,
+   "delay_h": 2.0,
+   "score": 68
+  },
+  {
+   "id": "2127228465334337871",
+   "url": "https://x.com/onhand_terry/status/2127228465334337871",
+   "text": "it was special with MJ because he's a 1 of 1. They'd just be a factory if anyone can jump in",
+   "kind": "replied_to",
+   "at": "Nov 29 08:29 PM CT",
+   "date": "2026-11-29",
+   "imp": 5,
+   "likes": 0,
+   "replies": 0,
+   "reposts": 0,
+   "bm": 0,
+   "words": 21,
+   "parent_author": "?",
+   "parent_url": "https://x.com/i/status/2126845832465174919",
+   "parent_text": "Nike should build its own social network and turn itself into the world's largest creator led footwear marketplace.\n\nWhy doesn't MrBeast have his own Nike line? Why don't the top 1,000 creators in the",
+   "parent_imp": 7422,
+   "delay_h": 25.3,
+   "score": 5
+  }
+ ],
  "notes": {
-  "date": "2026-11-29",
-  "summary": "Sunday: still no replies from @onhand_terry in the last 7 days (rechecked 12:31 PM CT). The Nov 27-29 queue picks went unused.",
+  "date": "2026-11-30",
+  "summary": "Back on X Sunday night (Nov 29, ~8:30 PM CT): 3 off-queue replies. The @JonErlichman one-liner did 1,144 views and 16 likes; Nov 27-29 queue picks went unused.",
   "lessons": [
-   "Big parents still carry reach: the @codyaims parent had 137k views, but a short 'DM'ing you' reply only drew 31.",
-   "Off-queue replies to accounts Terry already knows have landed likes before; the queue picks are going unused.",
-   "Eight days without a reply means zero new reach; one early reply on a fresh pick would restart the data."
+   "Short and dry still wins: 'First half are all physical infrastructure' on a 73.7k-view @JonErlichman chart drew 1,144 views and 16 likes.",
+   "Parent size isn't enough on its own: the @cjc reply sat under a 224k-view post but got 68 views.",
+   "Replies landed ~13-36 hours after the parents; earlier replies on fresh picks should reach further."
   ],
   "trends": [
-   "Last 7 days: 0 replies. Nothing posted Nov 22 to 29 so far."
-  ],
-  "followers": 50
+   "Last 7 days: 3 replies, 1,217 views, 16 likes, all on Nov 29 evening CT."
+  ]
  }
 }
